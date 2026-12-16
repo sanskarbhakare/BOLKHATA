@@ -1,0 +1,6 @@
+{
+  "name": "Dukaan AI",
+  "description": "Your Business. Your Language. Your AI Assistant. Voice-first shop management for Indian kirana stores and small retailers in Marathi, Hindi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
